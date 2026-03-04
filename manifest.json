@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "FB Unsend Bulk (Chat Only)",
+  "description": "Bulk unsend messages in the currently open Facebook/Messenger chat.",
+  "version": "0.1.0",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.facebook.com/messages/*",
+    "https://www.messenger.com/*"
+  ],
+  "action": {
+    "default_title": "FB Unsend Bulk",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.facebook.com/messages/*",
+        "https://www.messenger.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

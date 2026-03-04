@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FB Unsend Bulk</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 12px;
+        width: 280px;
+        color: #111;
+        background: #f7f7f8;
+      }
+      h1 {
+        font-size: 14px;
+        margin: 0 0 8px;
+      }
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 8px;
+      }
+      label {
+        font-size: 12px;
+      }
+      input {
+        width: 110px;
+        padding: 4px 6px;
+        font-size: 12px;
+      }
+      button {
+        width: 100%;
+        padding: 8px 10px;
+        border: none;
+        border-radius: 6px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      #startBtn {
+        background: #1b74e4;
+        color: #fff;
+        margin-bottom: 6px;
+      }
+      #stopBtn {
+        background: #e11d48;
+        color: #fff;
+      }
+      .note {
+        font-size: 11px;
+        color: #444;
+        line-height: 1.4;
+        margin-top: 8px;
+      }
+      .status {
+        font-size: 11px;
+        color: #0f172a;
+        margin: 6px 0 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Thu hoi tin nhan hang loat</h1>
+
+    <div class="row">
+      <label for="limit">Gioi han tin nhan</label>
+      <input id="limit" type="number" min="1" max="500" step="1" />
+    </div>
+
+    <div class="row">
+      <label for="delay">Do tre (ms)</label>
+      <input id="delay" type="number" min="300" max="3000" step="50" />
+    </div>
+
+    <div class="row">
+      <label for="reverse">Xu ly tu moi nhat</label>
+      <input id="reverse" type="checkbox" />
+    </div>
+
+    <button id="startBtn">Bat dau</button>
+    <button id="stopBtn">Dung</button>
+
+    <div class="status" id="status">San sang.</div>
+    <div class="note">
+      Chi ap dung cho doan chat dang mo. Thu hoi hang loat co the mat thoi gian va co gioi han tu Facebook.
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
